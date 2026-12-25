@@ -1,0 +1,16 @@
+CustomerID,Feature,SHAP Value,Explanation
+NEW001,numeric__tenure,0.16906129141109252,Increases churn probability
+NEW001,categorical__Contract_Month-to-month,0.11328757090877821,Increases churn probability
+NEW001,categorical__OnlineSecurity_No,0.03760048471145859,Increases churn probability
+NEW001,categorical__InternetService_Fiber optic,-0.03716072770397714,Decreases churn probability
+NEW001,numeric__SpendPerMonth,0.03358445421293083,Increases churn probability
+NEW002,categorical__Contract_Month-to-month,-0.13695333248210817,Decreases churn probability
+NEW002,numeric__tenure,-0.06125470899788101,Decreases churn probability
+NEW002,categorical__Contract_Two year,-0.038013157898329764,Decreases churn probability
+NEW002,categorical__OnlineSecurity_No,-0.03200670498036375,Decreases churn probability
+NEW002,categorical__InternetService_Fiber optic,-0.025653856071294456,Decreases churn probability
+NEW003,categorical__Contract_Month-to-month,-0.13928538920582514,Decreases churn probability
+NEW003,categorical__OnlineSecurity_No,-0.034611765734165,Decreases churn probability
+NEW003,categorical__InternetService_Fiber optic,-0.031116100288578745,Decreases churn probability
+NEW003,categorical__PaymentMethod_Electronic check,-0.019080606964787424,Decreases churn probability
+NEW003,categorical__TechSupport_No,-0.018944644565841242,Decreases churn probability

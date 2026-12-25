@@ -1,0 +1,3 @@
+Model,Best CV ROC-AUC,Best Parameters,Time Seconds
+Logistic Regression,0.8443049605678951,"{'classifier__C': np.float64(0.4206039057901998), 'classifier__class_weight': None}",7.270171999996819
+XGBoost,0.8430378789778892,"{'classifier__colsample_bytree': np.float64(0.8689864653536618), 'classifier__learning_rate': np.float64(0.037094276752507684), 'classifier__max_depth': 4, 'classifier__n_estimators': 102, 'classifier__scale_pos_weight': np.float64(2.7683946488294313), 'classifier__subsample': np.float64(0.905269907953647)}",11.751490000002377

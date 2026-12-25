@@ -1,0 +1,60 @@
+CUSTOMER CHURN PREDICTION
+Five-Minute Presentation
+
+1. INTRODUCTION - 40 seconds
+
+Good morning everyone. I am Kavisundar N S.
+My project focuses on predicting telecom customer
+churn using machine learning.
+
+2. DATA AND EDA - 50 seconds
+
+I used the IBM Telco Customer Churn dataset.
+The project contains 7043
+customer records.
+
+I analyzed contract type, tenure, monthly charges,
+internet service and payment methods.
+
+3. FEATURE ENGINEERING - 50 seconds
+
+I created five additional customer features and used
+ColumnTransformer and Pipeline for preprocessing.
+
+Logistic Regression, Random Forest and XGBoost
+were evaluated using cross-validation.
+
+4. MODEL PERFORMANCE - 70 seconds
+
+The best two baseline models were tuned using
+RandomizedSearchCV.
+
+The selected model was XGBoost.
+
+On the independent test dataset, it achieved a
+ROC-AUC of 0.8454,
+an F1 score of 0.6324,
+and recall of 0.7727.
+
+The threshold was selected using a minimum
+75 percent validation recall objective.
+
+5. PREDICTIONS AND EXPLAINABILITY - 50 seconds
+
+I saved the final model using Joblib and created
+a standalone Python script to predict churn
+probabilities for new customers.
+
+I also used SHAP to explain three individual
+customer predictions.
+
+6. CONCLUSION - 40 seconds
+
+The model can support customer retention campaigns
+by identifying customers with higher predicted
+churn risk.
+
+Future improvements include probability calibration,
+fairness evaluation and continuous model monitoring.
+
+Thank you.

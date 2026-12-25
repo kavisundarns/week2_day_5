@@ -1,0 +1,6 @@
+Feature,Importance,Standard Deviation,Business Explanation
+Contract,0.11021924934968412,0.013133689722187853,Contract duration and customer commitment.
+tenure,0.041098347147496474,0.004692447196533853,Length of the customer relationship.
+InternetService,0.015555878693875026,0.004232994158251776,Type of internet service subscribed.
+OnlineSecurity,0.007296059328195437,0.001317720441940181,Subscription to security services.
+MonthlyCharges,0.004834957103388171,0.0020441671562823793,Monthly subscription cost.
