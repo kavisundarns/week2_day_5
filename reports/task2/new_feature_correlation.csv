@@ -1,0 +1,5 @@
+,Correlation with Churn
+SpendPerMonth,0.19680947239013186
+ServiceCount,-0.06262802032357911
+IsNewCustomer,0.3143320192482256
+HasSupportServices,-0.18397922999285013

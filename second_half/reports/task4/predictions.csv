@@ -1,0 +1,4 @@
+CustomerID,Churn Probability,Predicted Churn,Retention Priority
+NEW001,0.7670777,Yes,High
+NEW002,0.052387293,No,Normal
+NEW003,0.13138962,No,Normal
